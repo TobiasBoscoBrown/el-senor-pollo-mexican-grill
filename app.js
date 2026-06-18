@@ -39,7 +39,7 @@ var sg=$('#stepGrid'); if(sg){var S=[
  ['4','Dig in or take it home','Eat in the cantina, grab it to go, or order a family meal for the whole crew.']];
  sg.innerHTML=S.map(function(s){return '<div><div class="font-display text-ember text-[3rem] leading-none mb-2">'+s[0]+'</div><h4 class="font-display text-[1.15rem] leading-tight mb-1.5 uppercase tracking-wide">'+s[1]+'</h4><p class="text-mutedw text-[.95rem]">'+s[2]+'</p></div>';}).join('');}
 var fl=$('#faqList'); if(fl){var F=[
- ['Where is El Senor Pollo?','We are at 509 S Middleton Rd, Suite 106, in Middleton, ID 83644, in the Majiton Market Place West plaza on Middleton Road, with parking right out front.'],
+ ['Where is El Senor Pollo?','We are at 509 S Middleton Rd, Suite 106, in Middleton, ID 83644, in the plaza on Middleton Road right next to Casa Mexico, with parking out front.'],
  ['What are your hours?','We are open Monday through Saturday, 11AM to 9PM. We are closed on Sunday.'],
  ['What are you known for?','Charbroiled chicken and pollo asado, street tacos, quesabirria, burritos, fajitas, caldos and a Mexican and Guatemalan breakfast. Our homemade beans and house salsas get a lot of love.'],
  ['Do you have whole chicken family meals?','Yes. We grill whole chickens and offer family style meals with sides, great to feed the whole table or to take home.'],
